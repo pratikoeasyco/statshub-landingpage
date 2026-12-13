@@ -13,7 +13,7 @@ const inter = Inter({
    Sem ele, o site usa o ícone gerado em app/icon.tsx. */
 const favicon = findFavicon();
 
-const SITE_URL = "https://statshub.com.br";
+const SITE_URL = "https://usestatshub.com.br";
 const TITLE = "StatsHub - Plataforma de Análise de Futebol";
 const DESCRIPTION =
   "Estatísticas avançadas, scanner ao vivo com gráfico de pressão, robôs de alerta e IA para análise. Tome decisões mais inteligentes e encontre oportunidades em segundos.";

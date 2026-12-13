@@ -32,7 +32,7 @@ export const NAV_LINKS = [
 export const CTA_TARGET = "#planos";
 
 /** App da plataforma: login e início do teste gratuito. */
-export const LOGIN_URL = "https://app.statshub.com.br/login";
+export const LOGIN_URL = "https://app.usestatshub.com.br/login";
 
 /** Suporte no Telegram (botão flutuante + rodapé). */
 export const SUPPORT_URL = "https://t.me/supguizaum";

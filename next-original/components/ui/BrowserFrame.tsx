@@ -15,7 +15,7 @@ type Props = {
  */
 export function BrowserFrame({
   children,
-  url = "app.statshub.com.br",
+  url = "app.usestatshub.com.br",
   className = "",
   bare = false,
 }: Props) {

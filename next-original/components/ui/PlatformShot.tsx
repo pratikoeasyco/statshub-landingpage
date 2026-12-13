@@ -45,11 +45,11 @@ const DESIGN: Record<ModuleId, { w: number; h: number }> = {
 };
 
 const URLS: Record<ModuleId, string> = {
-  jogos: "app.statshub.com.br/jogos",
-  scanner: "app.statshub.com.br/scanner",
-  robos: "app.statshub.com.br/robos",
-  james: "app.statshub.com.br/james",
-  zeus: "app.statshub.com.br/zeus",
+  jogos: "app.usestatshub.com.br/jogos",
+  scanner: "app.usestatshub.com.br/scanner",
+  robos: "app.usestatshub.com.br/robos",
+  james: "app.usestatshub.com.br/james",
+  zeus: "app.usestatshub.com.br/zeus",
 };
 
 type Props = {

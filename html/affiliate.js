@@ -1,5 +1,5 @@
 /**
- * Rastreamento de afiliado — statshub.com.br (página de vendas).
+ * Rastreamento de afiliado — usestatshub.com.br (página de vendas).
  *
  * Substitui a versão da NeonPay. O que mudou:
  *   - o parâmetro passou de `code` para `aff` (é o que a Kirvano lê no checkout);
@@ -8,7 +8,7 @@
  *   - o carimbo no botão só acontece com UUID da Kirvano — código velho da
  *     NeonPay não existe lá e carimbá-lo atropelaria a atribuição dela.
  *
- * A gravação que realmente dura os 60 dias é a de app.statshub.com.br/r/<uuid>,
+ * A gravação que realmente dura os 60 dias é a de app.usestatshub.com.br/r/<uuid>,
  * feita no cabeçalho HTTP: o Safari (ITP) corta cookie escrito por JS em 7 dias.
  * O que este arquivo faz é redundância — e o carimbo do CTA, que é o que diz à
  * Kirvano quem indicou.
@@ -18,7 +18,7 @@
   var PARAM = 'aff';
   var LEGACY_PARAM = 'code';
   var MAX_AGE = 60 * 24 * 60 * 60; // mesmo número configurado na Kirvano
-  var DOMAIN = 'statshub.com.br';
+  var DOMAIN = 'usestatshub.com.br';
   var SAFE = /^[A-Za-z0-9_-]{1,64}$/;
   var KIRVANO_AFF = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
